@@ -1,0 +1,69 @@
+$primary: #ff1493;      
+$secondary: #ff69b4;     
+$light-pink: #fff0f5;    
+
+[data-bs-theme="dark"] {
+  --bs-body-bg: #1a1a1a;
+  --bs-body-color: #f8f9fa;
+  --bs-card-bg: #2d2d2d;
+  $primary: #ff69b4; 
+}
+
+body {
+  background-image: url('assets/beautiful-flower.png');
+  background-attachment: fixed;
+  background-size: cover;
+  transition: background 0.3s ease;
+}
+
+[data-bs-theme="dark"] body {
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+section {
+  background-color: var(--bs-tertiary-bg);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba($primary, 0.1);
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  }
+}
+
+.nav-link {
+  border-radius: 50px;
+  padding: 0.5rem 1.2rem !important;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background: rgba($primary, 0.1);
+  }
+}
+.bg-robin-pink {
+    background-color: $primary !important;
+}
+
+.text-robin-pink {
+    color: $primary !important;
+}
+.btn-primary {
+    background-color: $primary !important;
+    border-color: $primary !important;
+    color: white !important;
+    transition: all 0.3s ease;
+
+    &:hover {
+        background-color: $secondary !important;
+        border-color: $secondary !important;
+        transform: scale(1.05); 
+    }
+}
+.form-label {
+    color: $primary;
+    font-weight: bold;
+}

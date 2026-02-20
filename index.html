@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="main.css">
+    <title>Personal Website Recreation</title>
+</head>
+
+<body>
+    <header class="bg-robin-pink text-white py-5 shadow">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">👋 Hello, I'm Robin Charmaine Chinoyi</h1>
+            <p class="lead">Peace & Governance Graduate | Aspiring Web Developer</p>
+            <button class="btn btn-light rounded-pill mt-3 shadow-sm" id="themeBtn">🌙 Switch Mode</button>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg sticky-top bg-body shadow-sm py-3">
+        <div class="container justify-content-center">
+            <div class="navbar-nav gap-3">
+                <a class="nav-link active fw-bold" href="#about">About</a>
+                <a class="nav-link fw-bold" href="#media">Media</a>
+                <a class="nav-link fw-bold" href="#hobbies">Hobbies</a>
+                <a class="btn btn-primary text-white px-4 rounded-pill shadow-sm" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <a class="nav-link btn bg-robin-pink text-white px-4 rounded-pill" ...></a>
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <section id="about" class="shadow-sm">
+                <h2 class="text-robin-pink mb-4">About Me</h2>
+                <p>I hold an honors degree in <strong>Peace and Governance</strong> and am currently exploring the
+                    tech world through <strong>Web Development</strong>.</p>
+                <p>I am living in <strong>Bindura</strong>, I'm passionate about fashion, creativity, and personal
+                    growth.</p>
+            </section>
+
+            <section id="media" class="shadow-sm">
+                <h2 class="text-robin-pink mb-4">My Media</h2>
+                <div class="ratio ratio-16x9 mb-4">
+                    <video src="assets/my-video.mp4" controls class="rounded shadow-sm"></video>
+                </div>
+                <audio src="assets/birds-chirping-75156.mp3" controls class="w-100 mt-3"></audio>
+            </section>
+        </div>
+
+        <div class="col-lg-4">
+            <section id="hobbies" class="shadow-sm h-100">
+                <h2 class="text-robin-pink mb-3">Hobbies</h2>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge rounded-pill bg-secondary p-2 px-3">Web Development</span>
+                    <span class="badge rounded-pill bg-secondary p-2 px-3">Creative Projects</span>
+                    <span class="badge rounded-pill bg-secondary p-2 px-3">Fashion & Beauty</span>
+                    <span class="badge rounded-pill bg-secondary p-2 px-3">Research</span>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <section id="contact" class="mt-4 shadow-sm">
+        <h2 class="text-robin-pink">Contact Me</h2>
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" class="form-control" placeholder="Enter name">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" placeholder="robin@example.com">
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Message</label>
+                <textarea class="form-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary px-5 rounded-pill shadow-sm">Send Message</button>
+        </form>
+    </section>
+    </main>
+
+    <footer class="text-center py-4 text-muted">
+        <p>&copy; 2026 Robin Charmaine Chinoyi</p>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('themeBtn');
+        btn.addEventListener('click', () => {
+            const html = document.documentElement;
+            const isDark = html.getAttribute('data-bs-theme') === 'dark';
+            html.setAttribute('data-bs-theme', isDark ? 'light' : 'dark');
+            btn.innerText = isDark ? '🌙 Switch Mode' : '☀️ Light Mode';
+        });
+    </script>
+</body>
+
+</html>
